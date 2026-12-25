@@ -1,0 +1,4 @@
+sens09 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens09' -T 0.01 --duration 60 --log log_7b_T001_sens09.csv &
+sens10 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens10' -T 0.01 --duration 60 --log log_7b_T001_sens10.csv &
+sens11 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens11' -T 0.01 --duration 60 --log log_7b_T001_sens11.csv &
+sens12 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens12' -T 0.01 --duration 60 --log log_7b_T001_sens12.csv &

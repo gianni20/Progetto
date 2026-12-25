@@ -1,0 +1,11 @@
+containernet> sh tc -s qdisc show dev r3-eth2
+qdisc netem 1: root refcnt 13 limit 100000 delay 50ms seed 8634687439819827576
+ Sent 15039979 bytes 139907 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  delayed 139907 dropped 0 corrupted 0 duplicated 0 reordered 0 ecn_marked 0
+qdisc tbf 2: parent 1:1 rate 1Mbit burst 1540b lat 7.99s 
+ Sent 15039979 bytes 139907 pkt (dropped 0, overlimits 7551 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc pfifo 3: parent 2:1 limit 50p
+ Sent 15039979 bytes 139907 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0

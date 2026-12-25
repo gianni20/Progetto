@@ -105,7 +105,7 @@ def topology():
     info(c0.cmd('curl -X POST -d \'{"gateway":"200.0.0.9"}\' http://localhost:8080/router/0000000000000004'))
     
     # collector start
-    info(net.get('collector').cmd(PERCORSO_PY + 'collector.py > collector.log 2>&1 &'))
+    info(net.get('collector').cmd(PERCORSO_PY + ' collector.py > collector.log 2>&1 &'))
     info('*** Running CLI\n')
     CLI(net)
 

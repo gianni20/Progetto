@@ -1,0 +1,12 @@
+sens01 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens01' -T 1 --duration 60 --log log_7a_sens01.csv &
+sens02 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens02' -T 1 --duration 60 --log log_7a_sens02.csv &
+sens03 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens03' -T 1 --duration 60 --log log_7a_sens03.csv &
+sens04 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens04' -T 1 --duration 60 --log log_7a_sens04.csv &
+sens05 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens05' -T 1 --duration 60 --log log_7a_sens05.csv &
+sens06 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens06' -T 1 --duration 60 --log log_7a_sens06.csv &
+sens07 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens07' -T 1 --duration 60 --log log_7a_sens07.csv &
+sens08 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens08' -T 1 --duration 60 --log log_7a_sens08.csv &
+sens09 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens09' -T 1 --duration 60 --log log_7a_sens09.csv &
+sens10 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens10' -T 1 --duration 60 --log log_7a_sens10.csv &
+sens11 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens11' -T 1 --duration 60 --log log_7a_sens11.csv &
+sens12 /home/gianni/.conda/envs/cn/bin/python sensore.py 'sens12' -T 1 --duration 60 --log log_7a_sens12.csv &

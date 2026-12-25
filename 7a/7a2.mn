@@ -1,0 +1,3 @@
+sens01 ping -c 20 collector > ping_7a_A.txt &
+sens05 ping -c 20 collector > ping_7a_B.txt &
+sens09 ping -c 20 collector > ping_7a_C.txt &
