@@ -1,0 +1,2 @@
+node_id,edificio,temperatura_C,umidita_pct,pressione_hPa,timestamp_invio,timestamp_ricezione
+sens01,A,18.71,45.8,1019.52,2026-12-25T18:40:20.551,2026-12-25T18:40:20.575

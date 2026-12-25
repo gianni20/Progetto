@@ -1,0 +1,2 @@
+seq,node_id,edificio,timestamp_invio,tempo_risposta_ms,status_code,esito
+1,sens01,A,2026-12-25T18:40:20.551,40.148,201,OK
