@@ -1,0 +1,10 @@
+--- Statistiche ambientali per edificio ---
+Edificio A (5760 misure) | Temp: 20.09 °C (std 1.30) | Umid: 44.92% (std 2.01) | Press: 1016.89 hPa (std 3.46)
+Edificio B (5760 misure) | Temp: 22.15 °C (std 1.07) | Umid: 38.97% (std 2.45) | Press: 1016.95 hPa (std 3.45)
+Edificio C (5748 misure) | Temp: 12.44 °C (std 2.49) | Umid: 82.91% (std 8.85) | Press: 1017.24 hPa (std 3.46)
+
+--- Ritardo HTTP medio per edificio ---
+Edificio A | Media:  696.79 ms | Mediana:  728.55 ms | Std: 142.64 ms
+Edificio B | Media:  706.44 ms | Mediana:  739.06 ms | Std: 141.48 ms
+Edificio C | Media: 1127.18 ms | Mediana: 1020.47 ms | Std: 753.09 ms
+==============================================================

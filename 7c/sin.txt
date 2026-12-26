@@ -1,0 +1,5 @@
+=== RIEPILOGO ESPERIMENTO 7.c (Sito C, T = 1 s, 60 s) ===
+Loss 0%  | OK: 240 | Errori:  0 | Media: 257.64 ms | Mediana: 254.40 ms | Std:  20.95 ms | Min: 250.52 ms | Max: 422.79 ms
+Loss 5%  | OK: 240 | Errori:  0 | Media: 432.92 ms | Mediana: 250.87 ms | Std: 376.69 ms | Min: 248.08 ms | Max: 2392.52 ms
+Loss 10% | OK: 240 | Errori:  0 | Media: 719.14 ms | Mediana: 252.40 ms | Std: 809.10 ms | Min: 248.72 ms | Max: 4714.84 ms
+=========================================================
